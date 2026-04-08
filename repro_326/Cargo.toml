@@ -1,0 +1,7 @@
+[package]
+name = "derivre-repro-326"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+derivre = { version = "=0.3.8", default-features = false }

@@ -6,6 +6,7 @@ members = [
     "json_stats",
     "json_schema_test_suite",
     "llg_test_utils",
+    "repro_326",
     "toktrie",
     "toktrie_hf_tokenizers",
     "toktrie_hf_downloader",
